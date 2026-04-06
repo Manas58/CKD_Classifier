@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+ckd_env/
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (optional - if large)
+# data/
+
+# Saved Models
+saved_models/
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
