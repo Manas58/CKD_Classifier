@@ -1,10 +1,14 @@
+````md
+# 📁 Project Structure - CKD Classification System
+
+```bash
 ckd_detection/
 │
-├── 📂 data/
+├── data/
 │   └── ckd.csv
 │       # Raw dataset (DO NOT modify directly)
 │
-├── 📂 notebooks/
+├── notebooks/
 │   ├── 01_data_exploration.ipynb
 │   │   # - df.head(), df.info(), df.describe()
 │   │   # - detect missing values, anomalies, distributions
@@ -19,7 +23,7 @@ ckd_detection/
 │       # - feature vs target analysis
 │       # - identify important features
 │
-├── 📂 preprocessing/
+├── preprocessing/
 │   ├── preprocess.py
 │   │   # Data cleaning pipeline:
 │   │   # - handle '?'
@@ -33,7 +37,7 @@ ckd_detection/
 │       # - scaling (NumPy-based)
 │       # - optional feature selection
 │
-├── 📂 utils/
+├── utils/
 │   ├── data_loader.py
 │   │   # - load dataset
 │   │   # - apply preprocessing + feature engineering
@@ -49,44 +53,44 @@ ckd_detection/
 │       # - model comparison plots
 │       # - training curves
 │
-├── 📂 models/
+├── models/
 │
-│   ├── 📂 logistic_regression/
+│   ├── logistic_regression/
 │   │   ├── myModel.py      # from-scratch (GD + sigmoid)
 │   │   ├── skModel.py      # sklearn version
 │   │   └── compare.py      # comparison logic
 │
-│   ├── 📂 svm/
+│   ├── svm/
 │   │   ├── skModel.py      # sklearn SVM
 │   │   └── compare.py
 │
-│   ├── 📂 knn/
+│   ├── knn/
 │   │   ├── myModel.py      # distance + voting
 │   │   ├── skModel.py
 │   │   └── compare.py
 │
-│   ├── 📂 decision_tree/
+│   ├── decision_tree/
 │   │   ├── myModel.py      # gini/entropy splits
 │   │   ├── skModel.py
 │   │   └── compare.py
 │
-│   ├── 📂 random_forest/
+│   ├── random_forest/
 │   │   ├── myModel.py      # ensemble of trees
 │   │   ├── skModel.py
 │   │   └── compare.py
 │
-│   └── 📂 naive_bayes/
+│   └── naive_bayes/
 │       ├── myModel.py      # Gaussian NB (from scratch)
 │       ├── skModel.py
 │       └── compare.py
 │
-├── 📂 evaluation/
+├── evaluation/
 │   └── compare_models.py
 │       # - aggregate all model metrics
 │       # - generate comparison table
 │       # - identify best model
 │
-├── 📂 results/
+├── results/
 │   ├── metrics.csv         # accuracy, precision, recall, F1
 │   └── plots/              # confusion matrices, charts
 │
@@ -101,10 +105,13 @@ ckd_detection/
     # - approach
     # - models used
     # - results & insights
+````
 
-------------------------------------------------------------------------
+---
 
-#Column Mapping for Dataset
+# 🧾 Column Mapping for Dataset
+
+```python
 column_mapping = {
     "id": "patient_id",
     "age": "age",
@@ -133,3 +140,7 @@ column_mapping = {
     "ane": "anemia",
     "classification": "target"
 }
+```
+
+```
+```
